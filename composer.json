@@ -1,0 +1,27 @@
+{
+    "name": "pprk/pdowrapper",
+    "description": "A lightweight PDO wrapper for PHP",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Pprk\\Pdowrap\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Pprk\\Pdowrap\\Tests\\": "tests/"
+        }
+    },
+    "authors": [
+        {
+            "name": "paprik"
+        }
+    ],
+    "require-dev": {
+        "phpunit/phpunit": "^11.5"
+    }
+}
